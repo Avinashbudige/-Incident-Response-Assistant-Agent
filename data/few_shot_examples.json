@@ -1,0 +1,20 @@
+[
+    {
+        "alert": "Checkout API latency spiked above threshold and error rates increased.",
+        "service": "checkout-api",
+        "class": "service_degradation",
+        "reasoning": "latency_spike + error_rate_increase"
+    },
+    {
+        "alert": "Unauthorized access detected from IP 192.168.1.100 to admin panel.",
+        "service": "admin-panel",
+        "class": "security_incident",
+        "reasoning": "unauthorized_access"
+    },
+    {
+        "alert": "Database connection pool exhausted, transactions failing.",
+        "service": "database",
+        "class": "infrastructure_failure",
+        "reasoning": "database_failure"
+    }
+]

@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+pydantic==2.6.1
+langgraph
+langchain-openai
+langchain-core
+python-dotenv==1.0.1
+psycopg2-binary==2.9.9
+mem0ai
+langchain-google-genai
